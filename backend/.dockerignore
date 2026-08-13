@@ -1,0 +1,9 @@
+.git
+.gitignore
+
+*.exe
+*.log
+server
+
+.env
+.env.local

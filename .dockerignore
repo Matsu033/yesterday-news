@@ -1,0 +1,14 @@
+.next
+node_modules
+
+backend
+frontend
+
+.git
+.gitignore
+
+.env
+.env.local
+
+*.log
+README.md
